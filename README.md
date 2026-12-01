@@ -15,4 +15,5 @@ Format: gzipped UTF-8 text. First line `#bolkey-pack 1<TAB>id<TAB>name<TAB>kind`
 ## Sources and licences
 
 - Spellings: [AI4Bharat Aksharantar](https://huggingface.co/datasets/ai4bharat/Aksharantar), CC BY 4.0.
-- Word counts: [Leipzig Corpora Collection](https://wortschatz.uni-leipzig.de/en/download) (hin_news_2020_1M, mar_news_2020_100K, mar_wikipedia_2021_300K; `<lang>_news_2023_300K` for the other languages).
+- Word counts: [Leipzig Corpora Collection](https://wortschatz.uni-leipzig.de/en/download), CC BY 4.0 (hin_news_2020_1M, mar_news_2020_100K, mar_wikipedia_2021_300K; `<lang>_news_2023_300K` for the other languages).
+  Citation: D. Goldhahn, T. Eckart and U. Quasthoff, "Building Large Monolingual Dictionaries at the Leipzig Corpora Collection: From 100 to 200 Languages", in Proceedings of the 8th International Language Resources and Evaluation Conference (LREC 2012).
