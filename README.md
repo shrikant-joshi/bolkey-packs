@@ -10,7 +10,7 @@ from this repository (Settings > Languages).
 | `mr-phonetic-2.tsv.gz` | The same for Marathi |
 | `es` `fr` `de` `pt` `it` `id` `nl` `tr` `pl` `.tsv.gz` | Spanish, French, German, Portuguese, Italian, Indonesian, Dutch, Turkish and Polish words for suggestions and autocorrect, with accents (`esta` gives `está`) |
 
-The `-2` files (Bolkey 0.7.10 and later) hold 150,000 Hindi and Marathi words and 100,000 Hinglish spellings. The files without `-2` are the
+The `-2` files (Bolkey 0.7.12 and later) hold 150,000 Hindi and Marathi words and 100,000 Hinglish spellings. The files without `-2` are the
 first, smaller lists; older Bolkey versions download those, so they stay.
 
 Format: gzipped UTF-8 text. First line `#bolkey-pack 1<TAB>id<TAB>name<TAB>kind`, then `latin<TAB>native<TAB>weight` (0-255).
